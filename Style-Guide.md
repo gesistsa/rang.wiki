@@ -1,6 +1,6 @@
 It would be good if our contributors can follow the following style.
 
-1. If possible, please use an editor that respects `.editorconfig`. But unfortunately, RStudio is not among them. But it boils down just one rule: use 4 spaces for indentation. Why? ["Mickey Mouse has four fingers, not two."](https://github.com/quanteda/quanteda/wiki/Style-guide#formatting)
+1. If possible, please use an editor that respects `.editorconfig`. But unfortunately, RStudio is not among them. But it boils down to just one rule: use 4 spaces for indentation. Why? ["Mickey Mouse has four fingers, not two."](https://github.com/quanteda/quanteda/wiki/Style-guide#formatting)
 
 2. Use the GNU style aka Tidyverse style of parentheses, add spaces around infix operators, add a space after comma
 
