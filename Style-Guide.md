@@ -38,7 +38,7 @@ Why? Your code needs to breath (Actually, no. It's because the editor used by th
 
 Why? One reason: auto-completion; also it reduces our cognitive load to name things, one of the only two hard things in computer science.
 
-4. Several nouns are created: `rang`, `ranglet`, `pkgrefs`, `pkgs`, `source`, `handle`, `dep_df`; most of them are documented in the `pkgref.R`. Repeat here:
+4. Several nouns are created: `rang`, `ranglet`, `pkgrefs`, `pkgs`, `source`, `handle`, `dep_df`; most of them are documented in `pkgref.R`. Repeat here:
 
 ```r
 ## we follow:
