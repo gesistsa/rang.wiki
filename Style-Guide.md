@@ -14,6 +14,13 @@ It would be good if our contributors can follow the following style.
 }
 ```
 
+```r
+.insert_materials_dir <- function(dockerfile_content) {
+    dockerfile_content$COPY <- append(dockerfile_content$COPY, "COPY materials/ ./materials/")
+    dockerfile_content
+}
+```
+
 Why? Your code needs to breath (Actually, no. It's because the editor used by the maintainer uses [flycheck](https://www.flycheck.org/en/latest/) and [lintr](https://github.com/r-lib/lintr) will mark code without those spaces).
 
 3. All functions are verbs see [#44](https://github.com/chainsawriot/rang/issues/44) For helper functions, use these verbs as suggestions
